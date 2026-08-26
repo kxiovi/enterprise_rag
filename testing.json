@@ -1,0 +1,394 @@
+[
+  {
+    "": "",
+    "config": "baseline",
+    "question": "How many days can I work remotely?",
+    "answer": "You can work remotely a maximum of 1 day per week, and that day must be a Friday. This is due to the URGENT AMENDMENT effective June 2024, which supersedes the previous policy allowing up to 3 remote days (Tue/Wed/Thu). All other days require in-person attendance.",
+    "pages_cited": "14, 2",
+    "latency_sec": "2.58"
+  },
+  {
+    "": "",
+    "config": "baseline",
+    "question": "What is the password length requirement?",
+    "answer": "The password length requirement is exactly 14 characters. Passwords shorter or longer than 14 characters will be rejected.",
+    "pages_cited": "14, 2, 8",
+    "latency_sec": "2.02"
+  },
+  {
+    "": "",
+    "config": "baseline",
+    "question": "What is the maximum equipment stipend?",
+    "answer": "The maximum equipment stipend is $1,000 per year.",
+    "pages_cited": "2, 5",
+    "latency_sec": "1.59"
+  },
+  {
+    "": "",
+    "config": "baseline",
+    "question": "Can I work remotely on Tuesday?",
+    "answer": "No, you cannot work remotely on Tuesday.  Effective June 2024, OmniCorp’s Remote Work Policy has been amended to limit remote work to a maximum of 1 day per week, and that day must be Friday. All other days, including Tuesday, require in-person attendance.",
+    "pages_cited": "14, 2",
+    "latency_sec": "1.93"
+  },
+  {
+    "": "",
+    "config": "baseline",
+    "question": "What services and vacation is a bereaved employee entitled to?",
+    "answer": "I don't have enough information to answer this question based on the provided policies.  The retrieved context details the Remote Work Equipment Stipend, Mental Health & Wellbeing Resources, and expense reporting policies, but it does not mention any specific services, leave, or benefits available to bereaved employees, such as bereavement leave, counseling support for grief, or other related entitlements. While Employee Assistance Programs (EAPs) are mentioned as providing confidential counseling, there is no explicit connection made between EAPs and bereavement support in the context provided. Therefore, the specific entitlements for a bereaved employee cannot be determined from the given information.",
+    "pages_cited": "12, 2, 5",
+    "latency_sec": "2.57"
+  },
+  {
+    "": "",
+    "config": "baseline",
+    "question": "Is independence day a company holiday",
+    "answer": "Yes, Independence Day is observed as a company holiday, but the office is open on that day (voluntarily). According to the Holiday Schedule in Appendix B, July 4 (Independence Day) is listed as an observed holiday with an \"Open (Voluntary)\" office status.",
+    "pages_cited": "13, 2, 5",
+    "latency_sec": "2.32"
+  },
+  {
+    "": "",
+    "config": "baseline",
+    "question": "are we open on christmas",
+    "answer": "No, the office is closed on Christmas.",
+    "pages_cited": "13, 14, 2, 4",
+    "latency_sec": "1.74"
+  },
+  {
+    "": "",
+    "config": "k_5",
+    "question": "How many days can I work remotely?",
+    "answer": "You can work remotely a maximum of 1 day per week, and that day must be a Friday.   This is due to the URGENT AMENDMENT effective June 2024, which supersedes the previous policy allowing up to 3 remote days (Tue/Wed/Thu). All other days require in-person attendance.",
+    "pages_cited": "14, 2",
+    "latency_sec": "2.74"
+  },
+  {
+    "": "",
+    "config": "k_5",
+    "question": "What is the password length requirement?",
+    "answer": "The password length requirement is exactly 14 characters. Passwords shorter or longer than 14 characters will be rejected.",
+    "pages_cited": "14, 2, 8",
+    "latency_sec": "2"
+  },
+  {
+    "": "",
+    "config": "k_5",
+    "question": "What is the maximum equipment stipend?",
+    "answer": "The maximum equipment stipend is $1,000 per year.",
+    "pages_cited": "2, 5",
+    "latency_sec": "1.92"
+  },
+  {
+    "": "",
+    "config": "k_5",
+    "question": "Can I work remotely on Tuesday?",
+    "answer": "No, you cannot work remotely on Tuesday.  Effective June 2024, OmniCorp’s Remote Work Policy has been amended to limit remote work to a maximum of 1 day per week, and that day must be Friday. All other days, including Tuesday, require in-person attendance.",
+    "pages_cited": "14, 2",
+    "latency_sec": "2.13"
+  },
+  {
+    "": "",
+    "config": "k_5",
+    "question": "What services and vacation is a bereaved employee entitled to?",
+    "answer": "I don't have enough information to answer this question based on the provided policies.  The retrieved context details the Remote Work Equipment Stipend, Mental Health & Wellbeing Resources, and expense reporting policies, but it does not mention any specific services, leave, or benefits available to bereaved employees, such as bereavement leave, counseling support for grief, or other related entitlements. While Employee Assistance Programs (EAPs) are mentioned as providing confidential counseling, there is no explicit connection made between EAPs and bereavement support in the context provided. Therefore, the specific entitlements for a bereaved employee cannot be determined from the given information.",
+    "pages_cited": "12, 2, 5",
+    "latency_sec": "2.81"
+  },
+  {
+    "": "",
+    "config": "k_5",
+    "question": "Is independence day a company holiday",
+    "answer": "Yes, Independence Day is a company holiday, but the office is open on that day (voluntarily). According to the Holiday Schedule in Appendix B, July 4 (Independence Day) is observed as a company holiday with an \"Open (Voluntary)\" office status.",
+    "pages_cited": "13, 2, 5",
+    "latency_sec": "2.1"
+  },
+  {
+    "": "",
+    "config": "k_5",
+    "question": "are we open on christmas",
+    "answer": "No, the office is closed on Christmas.",
+    "pages_cited": "13, 14, 2, 4",
+    "latency_sec": "1.91"
+  },
+  {
+    "": "",
+    "config": "k_10",
+    "question": "How many days can I work remotely?",
+    "answer": "You can work remotely a maximum of 1 day per week, and that day must be a Friday. This is due to the URGENT AMENDMENT effective June 2024, which supersedes the previous policy allowing up to 3 remote days (Tue/Wed/Thu). All other days require in-person attendance.",
+    "pages_cited": "14, 2",
+    "latency_sec": "2.22"
+  },
+  {
+    "": "",
+    "config": "k_10",
+    "question": "What is the password length requirement?",
+    "answer": "The password length requirement is exactly 14 characters. Passwords shorter or longer than 14 characters will be rejected.",
+    "pages_cited": "14, 2, 8",
+    "latency_sec": "1.82"
+  },
+  {
+    "": "",
+    "config": "k_10",
+    "question": "What is the maximum equipment stipend?",
+    "answer": "The maximum equipment stipend is $1,000 per year.",
+    "pages_cited": "2, 5",
+    "latency_sec": "1.49"
+  },
+  {
+    "": "",
+    "config": "k_10",
+    "question": "Can I work remotely on Tuesday?",
+    "answer": "No, you cannot work remotely on Tuesday.  Effective June 2024, OmniCorp’s Remote Work Policy has been amended to limit remote work to a maximum of 1 day per week, and that day must be Friday. All other days, including Tuesday, require in-person attendance.",
+    "pages_cited": "14, 2",
+    "latency_sec": "2.23"
+  },
+  {
+    "": "",
+    "config": "k_10",
+    "question": "What services and vacation is a bereaved employee entitled to?",
+    "answer": "I don't have enough information to answer this question based on the provided policies.  The retrieved context discusses the Remote Work Equipment Stipend, Mental Health & Wellbeing Resources, and expense reporting policies, but it does not mention any specific services, leave, or benefits available to bereaved employees, such as bereavement leave, counseling support for grief, or other related entitlements.",
+    "pages_cited": "12, 2, 5",
+    "latency_sec": "2.61"
+  },
+  {
+    "": "",
+    "config": "k_10",
+    "question": "Is independence day a company holiday",
+    "answer": "Yes, Independence Day is a company holiday, but the office is open on that day (voluntarily). According to the Holiday Schedule in Appendix B, July 4 (Independence Day) is listed as an observed holiday with an \"Open (Voluntary)\" office status.",
+    "pages_cited": "13, 2, 5",
+    "latency_sec": "2.1"
+  },
+  {
+    "": "",
+    "config": "k_10",
+    "question": "are we open on christmas",
+    "answer": "No, the office is closed on Christmas.",
+    "pages_cited": "13, 14, 2, 4",
+    "latency_sec": "1.75"
+  },
+  {
+    "": "",
+    "config": "temp_0",
+    "question": "How many days can I work remotely?",
+    "answer": "You can work remotely a maximum of 1 day per week, and that day must be a Friday. This is due to the URGENT AMENDMENT effective June 2024, which supersedes the previous policy allowing up to 3 remote days (Tue/Wed/Thu). All other days require in-person attendance.",
+    "pages_cited": "14, 2",
+    "latency_sec": "2.45"
+  },
+  {
+    "": "",
+    "config": "temp_0",
+    "question": "What is the password length requirement?",
+    "answer": "The password length requirement is exactly 14 characters. Passwords shorter or longer than 14 characters will be rejected.",
+    "pages_cited": "14, 2, 8",
+    "latency_sec": "1.73"
+  },
+  {
+    "": "",
+    "config": "temp_0",
+    "question": "What is the maximum equipment stipend?",
+    "answer": "The maximum equipment stipend is $1,000 per year.",
+    "pages_cited": "2, 5",
+    "latency_sec": "1.78"
+  },
+  {
+    "": "",
+    "config": "temp_0",
+    "question": "Can I work remotely on Tuesday?",
+    "answer": "No, you cannot work remotely on Tuesday.  Effective June 2024, OmniCorp’s Remote Work Policy has been amended to limit remote work to a maximum of 1 day per week, and that day must be Friday. All other days, including Tuesday, require in-person attendance.",
+    "pages_cited": "14, 2",
+    "latency_sec": "1.96"
+  },
+  {
+    "": "",
+    "config": "temp_0",
+    "question": "What services and vacation is a bereaved employee entitled to?",
+    "answer": "I don't have enough information to answer this question based on the provided policies.  The retrieved context discusses the Remote Work Equipment Stipend, Mental Health & Wellbeing Resources, and expense reporting policies, but it does not mention any specific services, leave, or benefits available to bereaved employees, such as bereavement leave, counseling support for grief, or other related entitlements. While Employee Assistance Programs (EAPs) are mentioned as providing confidential counseling, there is no explicit connection made between EAPs and bereavement support in the context provided. Therefore, details about bereavement entitlements cannot be determined from the given information.",
+    "pages_cited": "12, 2, 5",
+    "latency_sec": "2.94"
+  },
+  {
+    "": "",
+    "config": "temp_0",
+    "question": "Is independence day a company holiday",
+    "answer": "Yes, Independence Day is a company holiday, but the office is open on that day (voluntarily). According to the Holiday Schedule in Appendix B, July 4 (Independence Day) is listed as an observed event with an \"Open (Voluntary)\" office status. This means it is recognized as a holiday, but employees are not required to take the day off — attendance is voluntary.",
+    "pages_cited": "13, 2, 5",
+    "latency_sec": "2.27"
+  },
+  {
+    "": "",
+    "config": "temp_0",
+    "question": "are we open on christmas",
+    "answer": "No, the office is closed on Christmas.",
+    "pages_cited": "13, 14, 2, 4",
+    "latency_sec": "1.86"
+  },
+  {
+    "": "",
+    "config": "temp_0.3",
+    "question": "How many days can I work remotely?",
+    "answer": "You can work remotely a maximum of 1 day per week, and that day must be a Friday. This is due to the URGENT AMENDMENT effective June 2024, which supersedes the previous policy allowing up to 3 remote days (Tue/Wed/Thu). All other days require in-person attendance.",
+    "pages_cited": "14, 2",
+    "latency_sec": "2.48"
+  },
+  {
+    "": "",
+    "config": "temp_0.3",
+    "question": "What is the password length requirement?",
+    "answer": "The password length requirement is exactly 14 characters. Passwords shorter or longer than 14 characters will be rejected.",
+    "pages_cited": "14, 2, 8",
+    "latency_sec": "1.98"
+  },
+  {
+    "": "",
+    "config": "temp_0.3",
+    "question": "What is the maximum equipment stipend?",
+    "answer": "The maximum equipment stipend is $1,000 per year.",
+    "pages_cited": "2, 5",
+    "latency_sec": "1.75"
+  },
+  {
+    "": "",
+    "config": "temp_0.3",
+    "question": "Can I work remotely on Tuesday?",
+    "answer": "No, you cannot work remotely on Tuesday.  Effective June 2024, the Remote Work Policy has been amended to limit remote work to a maximum of 1 day per week, and that day must be Friday. All other days, including Tuesday, require in-person attendance.",
+    "pages_cited": "14, 2",
+    "latency_sec": "1.84"
+  },
+  {
+    "": "",
+    "config": "temp_0.3",
+    "question": "What services and vacation is a bereaved employee entitled to?",
+    "answer": "I don't have enough information to answer this question based on the provided policies.  The retrieved context discusses the Remote Work Equipment Stipend, Mental Health & Wellbeing Resources, and expense reporting policies, but it does not mention any specific services, leave, or benefits available to bereaved employees, such as bereavement leave, counseling support for grief, or time off policies related to death in the family.",
+    "pages_cited": "12, 2, 5",
+    "latency_sec": "2.23"
+  },
+  {
+    "": "",
+    "config": "temp_0.3",
+    "question": "Is independence day a company holiday",
+    "answer": "Yes, Independence Day is a company holiday, but the office is open on this day (voluntarily). According to the Holiday Schedule in Appendix B, July 4 (Independence Day) is listed as an observed holiday with an \"Open (Voluntary)\" office status.",
+    "pages_cited": "13, 2, 5",
+    "latency_sec": "2.25"
+  },
+  {
+    "": "",
+    "config": "temp_0.3",
+    "question": "are we open on christmas",
+    "answer": "No, the office is closed on Christmas.",
+    "pages_cited": "13, 14, 2, 4",
+    "latency_sec": "2.18"
+  },
+  {
+    "": "",
+    "config": "chunk_512",
+    "question": "How many days can I work remotely?",
+    "answer": "You can work remotely a maximum of 1 day per week, and that day must be a Friday. This is due to the URGENT AMENDMENT effective June 2024, which supersedes the previous policy allowing up to 3 remote days (Tue/Wed/Thu). All other days require in-person attendance.",
+    "pages_cited": "14, 2",
+    "latency_sec": "2.05"
+  },
+  {
+    "": "",
+    "config": "chunk_512",
+    "question": "What is the password length requirement?",
+    "answer": "The password length requirement is exactly 14 characters. Passwords shorter or longer than 14 characters will be rejected.",
+    "pages_cited": "14, 2, 8",
+    "latency_sec": "1.87"
+  },
+  {
+    "": "",
+    "config": "chunk_512",
+    "question": "What is the maximum equipment stipend?",
+    "answer": "The maximum equipment stipend is $1,000 per year.",
+    "pages_cited": "2, 5",
+    "latency_sec": "1.63"
+  },
+  {
+    "": "",
+    "config": "chunk_512",
+    "question": "Can I work remotely on Tuesday?",
+    "answer": "No, you cannot work remotely on Tuesday.  Effective June 2024, OmniCorp’s Remote Work Policy has been amended to limit remote work to a maximum of 1 day per week, and that day must be Friday. All other days, including Tuesday, require in-person attendance.",
+    "pages_cited": "14, 2",
+    "latency_sec": "1.75"
+  },
+  {
+    "": "",
+    "config": "chunk_512",
+    "question": "What services and vacation is a bereaved employee entitled to?",
+    "answer": "I don't have enough information to answer this question based on the provided policies.  The retrieved context discusses the Remote Work Equipment Stipend, Mental Health & Wellbeing Resources, and expense reporting policies, but it does not mention any specific services, leave, or benefits available to bereaved employees, such as bereavement leave, counseling support for grief, or time off policies related to death in the family.",
+    "pages_cited": "12, 2, 5",
+    "latency_sec": "2.36"
+  },
+  {
+    "": "",
+    "config": "chunk_512",
+    "question": "Is independence day a company holiday",
+    "answer": "Yes, Independence Day is a company holiday, but the office is open on that day (voluntarily). According to the Holiday Schedule in Appendix B, July 4 (Independence Day) is listed as an observed holiday with an \"Open (Voluntary)\" office status. This means employees may choose to take the day off, but the office remains operational.",
+    "pages_cited": "13, 2, 5",
+    "latency_sec": "2.59"
+  },
+  {
+    "": "",
+    "config": "chunk_512",
+    "question": "are we open on christmas",
+    "answer": "No, the office is closed on Christmas.",
+    "pages_cited": "13, 14, 2, 4",
+    "latency_sec": "1.96"
+  },
+  {
+    "": "",
+    "config": "chunk_2048",
+    "question": "How many days can I work remotely?",
+    "answer": "You can work remotely a maximum of 1 day per week, and that day must be a Friday. This is due to the URGENT AMENDMENT effective June 2024, which supersedes the previous policy allowing up to 3 remote days (Tue/Wed/Thu). All other days require in-person attendance.",
+    "pages_cited": "14, 2",
+    "latency_sec": "2.02"
+  },
+  {
+    "": "",
+    "config": "chunk_2048",
+    "question": "What is the password length requirement?",
+    "answer": "The password length requirement is exactly 14 characters. Passwords shorter or longer than 14 characters will be rejected.",
+    "pages_cited": "14, 2, 8",
+    "latency_sec": "1.73"
+  },
+  {
+    "": "",
+    "config": "chunk_2048",
+    "question": "What is the maximum equipment stipend?",
+    "answer": "The maximum equipment stipend is $1,000 per year.",
+    "pages_cited": "2, 5",
+    "latency_sec": "1.74"
+  },
+  {
+    "": "",
+    "config": "chunk_2048",
+    "question": "Can I work remotely on Tuesday?",
+    "answer": "No, you cannot work remotely on Tuesday.  Effective June 2024, OmniCorp’s Remote Work Policy has been amended to limit remote work to a maximum of 1 day per week, and that day must be Friday. All other days, including Tuesday, require in-person attendance.",
+    "pages_cited": "14, 2",
+    "latency_sec": "2"
+  },
+  {
+    "": "",
+    "config": "chunk_2048",
+    "question": "What services and vacation is a bereaved employee entitled to?",
+    "answer": "I don't have enough information to answer this question based on the provided policies.  The retrieved context discusses the Remote Work Equipment Stipend, Mental Health & Wellbeing Resources, and expense reporting policies, but it does not mention any specific services, leave, or benefits available to bereaved employees, such as bereavement leave, counseling support for grief, or time off policies related to death in the family.",
+    "pages_cited": "12, 2, 5",
+    "latency_sec": "2.18"
+  },
+  {
+    "": "",
+    "config": "chunk_2048",
+    "question": "Is independence day a company holiday",
+    "answer": "Yes, Independence Day is a company holiday, but the office is open on that day (voluntarily). According to the Holiday Schedule in Appendix B, July 4 (Independence Day) is listed as an observed event with an \"Open (Voluntary)\" office status. This means it is recognized as a holiday, but employees are not required to take the day off — attendance is voluntary.",
+    "pages_cited": "13, 2, 5",
+    "latency_sec": "2.02"
+  },
+  {
+    "": "",
+    "config": "chunk_2048",
+    "question": "are we open on christmas",
+    "answer": "No, the office is closed on Christmas.",
+    "pages_cited": "13, 14, 2, 4",
+    "latency_sec": "2.07"
+  }
+]
